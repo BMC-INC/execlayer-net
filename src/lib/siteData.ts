@@ -172,7 +172,7 @@ export const filedPatents = [
     serial: "U.S. Provisional 63/901,870",
     filing: "Filed October 20, 2025",
     summary:
-      "Voice-driven parts retrieval for industrial and retail counter operations.",
+      "Voice-driven parts retrieval for industrial and retail counter operations. No longer pursued; allowed to lapse October 20, 2026.",
   },
   {
     number: 2,
@@ -221,6 +221,14 @@ export const filedPatents = [
     filing: "Filed August 12, 2026",
     summary:
       "A proposed physically isolated authority module for governing actions from probabilistic models. Describes a separate grant-verification boundary for actuators connected through the module, including the host-compromise threat model. This filing describes an architecture, not a claim of deployed hardware validation.",
+  },
+  {
+    number: 8,
+    name: "Evidence-Bound Physical Learning (EBPL)",
+    serial: "U.S. Provisional 64/212,253",
+    filing: "Filed December 4, 2026",
+    summary:
+      "Governs when a robot's stored physical experience is allowed to control an action, withdrawing and restoring that authority as hardware and conditions change instead of deleting what it learned. Publicly disclosed alongside the ELIB benchmark.",
   },
 ];
 

@@ -127,7 +127,7 @@ export default function Home() {
           I publish the architecture behind the work: twelve papers covering
           execution authority, financial transactions, neural interfaces,
           autonomous space systems, and the AGB, OHB, MGIB, and ELIB governance
-          benchmarks. I have also filed seven provisional patent applications.
+          benchmarks. I have also filed eight provisional patent applications.
         </p>
         <p className="text-[var(--color-muted)] leading-relaxed mb-4">
           My standards work includes CEN-CENELEC JTC 21 WG2/WG3, ISO/IEC JTC

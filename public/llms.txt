@@ -12,14 +12,15 @@ Contact: james@execlayer.io. The site is a professional introduction for clients
 - ISO/IEC JTC 1/SC 42, observer via UNE
 
 ## Intellectual Property
-Seven U.S. provisional patent applications reported in the filing record:
-- 63/901,870 (Filed October 20, 2025): PartsGenie AI
+Eight U.S. provisional patent applications reported in the filing record:
+- 63/901,870 (Filed October 20, 2025): PartsGenie AI (not pursued; lapsed October 20, 2026)
 - 63/952,140 (Filed December 31, 2025): GenOps / Blueprint Protocol
 - 63/983,308 (Filed February 14, 2026): DetGate, deterministic execution-bound governance gating
 - 64/014,664 (Filed March 23, 2026): Emotional Signal Capture, governed emotional signal capture and attested calibration
 - 64/069,063 (Filed May 19, 2026): SovereignGate, XRPL-native governance enforcement
 - 64/099,216 (Filed June 25, 2026): Evidence-Bound Deterministic Authority Kernel
 - 64/132,061 (Filed August 12, 2026): SovereignClaw AI-HSM, physically isolated authority enforcement module
+- 64/212,253 (Filed December 4, 2026): Evidence-Bound Physical Learning (EBPL), governing when stored robot experience may control physical action
 
 Portfolio through-line: deterministic gating, schema-based authority evaluation, cryptographic receipt verification.
 

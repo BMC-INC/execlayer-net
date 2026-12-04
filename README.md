@@ -20,7 +20,7 @@ reuse, and no repository-wide open-source license is included.
 | `/` | Who James is, and the short version of the work |
 | `/work` | Founder’s body of work: companies, products, research, physical engineering, operating results, and recognition. `/record` permanently redirects here. |
 | `/research` | Twelve published papers, four published benchmarks (including the ELIB v0.2 preprint), books, and separately labeled further research |
-| `/patents` | Seven provisional patent applications, with serial numbers and dates |
+| `/patents` | Eight provisional patent applications, with serial numbers and dates |
 | `/ecosystem` | What gets built on ExecLayer: the execution kernel, the governed skill supply chain, the credentialing directory, the measurement instruments |
 | `/evidence` | Primary sources for the claims made elsewhere: press, standards committees, DOIs, federal registration |
 | `/philosophy` | The five operating principles behind the engineering |
