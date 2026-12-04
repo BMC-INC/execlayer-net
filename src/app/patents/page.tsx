@@ -5,12 +5,12 @@ import { filedPatents } from "@/lib/siteData";
 export const metadata: Metadata = {
   title: "Patents",
   description:
-    "Seven provisional patents filed pro se, covering deterministic execution gating, governed emotional calibration, XRPL-native governance, neural-interface enforcement, and physically isolated authority enforcement.",
+    "Eight provisional patents filed pro se, covering deterministic execution gating, governed emotional calibration, XRPL-native governance, neural-interface enforcement, physically isolated authority enforcement, and evidence-bound robot learning.",
   alternates: { canonical: "https://execlayer.net/patents" },
   openGraph: {
     title: "Patents | James Benton",
     description:
-      "Seven provisional patents filed pro se, covering deterministic execution gating, governed emotional calibration, XRPL-native governance, neural-interface enforcement, and physically isolated authority enforcement.",
+      "Eight provisional patents filed pro se, covering deterministic execution gating, governed emotional calibration, XRPL-native governance, neural-interface enforcement, physically isolated authority enforcement, and evidence-bound robot learning.",
     url: "https://execlayer.net/patents",
     type: "website",
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Patents | James Benton",
     description:
-      "Seven provisional patents filed pro se, covering deterministic execution gating, governed emotional calibration, XRPL-native governance, neural-interface enforcement, and physically isolated authority enforcement.",
+      "Eight provisional patents filed pro se, covering deterministic execution gating, governed emotional calibration, XRPL-native governance, neural-interface enforcement, physically isolated authority enforcement, and evidence-bound robot learning.",
   },
 };
 
@@ -30,6 +30,7 @@ const patentDates: Record<number, string> = {
   5: "2026-05-19",
   6: "2026-06-25",
   7: "2026-08-12",
+  8: "2026-12-04",
 };
 
 export default function PatentsPage() {
@@ -40,7 +41,7 @@ export default function PatentsPage() {
       </h1>
 
       <p className="text-[var(--color-muted)] text-lg leading-relaxed mb-14">
-        Seven provisional patents, all filed pro se as a micro entity. I write my
+        Eight provisional patents, all filed pro se as a micro entity. I write my
         own claims because nobody understands this architecture better than the
         person who built it, and because filing pro se forces you to know exactly
         what you invented.

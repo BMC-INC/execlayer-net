@@ -220,7 +220,7 @@ export default function WorkPage() {
           simulation, with hardware and independent-system validation still ahead.
         </p>
         <p className="text-[var(--color-muted)] leading-relaxed">
-          I have filed seven provisional patent applications, from voice-driven
+          I have filed eight provisional patent applications, from voice-driven
           parts identification through execution-bound governance and physically
           isolated authority enforcement. The{" "}
           <Link
