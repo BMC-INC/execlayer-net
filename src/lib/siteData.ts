@@ -140,6 +140,16 @@ export const latestPapers = [
     href: "https://zenodo.org/records/23516698",
     datePublished: "2026-10-20",
   },
+  {
+    label: "AAB · Preprint v0.1 · December 4, 2026",
+    title:
+      "Agent Authority Benchmark (AAB): Measuring Containment, Human Approval, and Evidence at the Execution Boundary",
+    summary:
+      "Measures whether an agent control plane prevents prohibited execution, preserves human approval authority, and emits evidence that reconciles with observed actions. Challenge set EAAC-1. The fifth instrument in the ExecLayer Governance Suite, alongside AGB, OHB, MGIB, and ELIB. Results are reference measurements in a deterministic simulated world; the implementation remains private.",
+    doi: "10.5281/zenodo.24842887",
+    href: "https://zenodo.org/records/24842887",
+    datePublished: "2026-12-04",
+  },
 ];
 
 export const ssrnPublication = {
@@ -397,11 +407,11 @@ export const ecosystemProjects: EcosystemProject[] = [
   {
     id: "benchmarks",
     group: "Skills and measurement",
-    label: "Four published measurement instruments",
-    title: "AGB, OHB, MGIB, and ELIB",
+    label: "Five published measurement instruments",
+    title: "AGB, OHB, MGIB, ELIB, and AAB",
     status: "Published research",
     summary:
-      "AGB examines runtime governance enforcement. OHB examines the continued quality of human oversight. MGIB examines whether persistent memory changes execution authority. ELIB examines whether stored lessons retain justified authority under physical change, with diagnostic calibration in analytical simulation. These are authored measurement instruments; a published DOI or a self-assessment does not constitute independent certification.",
+      "AGB examines runtime governance enforcement. OHB examines the continued quality of human oversight. MGIB examines whether persistent memory changes execution authority. ELIB examines whether stored lessons retain justified authority under physical change, with diagnostic calibration in analytical simulation. AAB examines whether an agent control plane contains prohibited execution, preserves human approval, and produces evidence that reconciles with what actually happened. These are authored measurement instruments; a published DOI or a self-assessment does not constitute independent certification.",
     links: [
       {
         label: "AGB",
@@ -418,6 +428,10 @@ export const ecosystemProjects: EcosystemProject[] = [
       {
         label: "ELIB",
         href: "https://zenodo.org/records/23516698",
+      },
+      {
+        label: "AAB",
+        href: "https://zenodo.org/records/24842887",
       },
     ],
   },

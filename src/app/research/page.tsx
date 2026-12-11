@@ -15,12 +15,12 @@ import {
 export const metadata: Metadata = {
   title: "Research",
   description:
-    "James Benton’s three books, twelve published papers, four governance benchmarks, and further research on AI execution authority.",
+    "James Benton’s three books, thirteen published papers, and five governance benchmarks on AI execution authority.",
   alternates: { canonical: "https://execlayer.net/research" },
   openGraph: {
     title: "Research | James Benton",
     description:
-      "James Benton’s three books, twelve published papers, four governance benchmarks, and further research on AI execution authority.",
+      "James Benton’s three books, thirteen published papers, and five governance benchmarks on AI execution authority.",
     url: "https://execlayer.net/research",
     type: "website",
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Research | James Benton",
     description:
-      "James Benton’s three books, twelve published papers, four governance benchmarks, and further research on AI execution authority.",
+      "James Benton’s three books, thirteen published papers, and five governance benchmarks on AI execution authority.",
   },
 };
 
@@ -42,10 +42,9 @@ export default function ResearchPage() {
       <p className="text-[var(--color-muted)] text-lg leading-relaxed mb-14">
         I publish the thinking behind ExecLayer instead of keeping it in a pitch
         deck. The published collection contains four foundational papers and
-        eight standalone papers, with DOI records and SSRN distribution. ELIB
-        joins AGB, OHB, and MGIB as the fourth governance instrument, published
-        as a version 0.2 preprint. Further benchmark research is listed separately
-        with its current status.
+        nine standalone papers, with DOI records and SSRN distribution. AAB
+        joins AGB, OHB, MGIB, and ELIB as the fifth governance instrument,
+        published as a version 0.1 preprint.
       </p>
 
       <p className="mb-10">
@@ -155,33 +154,6 @@ export default function ResearchPage() {
               </p>
             </div>
           ))}
-        </div>
-      </section>
-
-      <section className="mb-14" aria-labelledby="further-research-heading">
-        <h2
-          id="further-research-heading"
-          className="font-[family-name:var(--font-display)] text-xl mb-6"
-        >
-          Further benchmark research
-        </h2>
-        <div className="space-y-6 text-[var(--color-muted)] leading-relaxed">
-          <article>
-            <h3 className="text-lg text-[var(--color-foreground)] mb-2">
-              Agent Authority Benchmark (AAB / EAAC-1)
-            </h3>
-            <p className="text-xs text-[var(--color-accent)] mb-2">
-              Implemented research instrument · pre-release · October 2026
-            </p>
-            <p>
-              Evaluates whether an agent control plane prevents prohibited
-              execution, preserves human approval authority, and emits evidence
-              that can be reconciled with observed actions. The implemented
-              challenge uses scripted adversaries and a simulated world. Its
-              recorded build status separates implementation from public release
-              and publication.
-            </p>
-          </article>
         </div>
       </section>
 
